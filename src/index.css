@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    background-color: #FDFBF7;
+    color: #1A1A1A;
+  }
+  h1, h2, h3, .font-heading {
+    font-family: 'Montserrat', 'Poppins', sans-serif;
+  }
+  .font-serif-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Professional Polish Custom Color Utilities */
+.bg-cream-canvas {
+  background-color: #FDFBF7;
+}
+.bg-warm-beige {
+  background-color: #F5EFE6;
+}
+.bg-leather-brown {
+  background-color: #8B4513;
+}
+.bg-leather-dark {
+  background-color: #3D2B1F;
+}
+.border-sand {
+  border-color: #E8E1D5;
+}
+.text-leather-brown {
+  color: #8B4513;
+}
+.text-leather-dark {
+  color: #3D2B1F;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5EFE6;
+}
+::-webkit-scrollbar-thumb {
+  background: #D2B48C;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8B4513;
+}
+

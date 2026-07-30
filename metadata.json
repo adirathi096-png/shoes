@@ -1,0 +1,6 @@
+{
+  "name": "SoleCraft Shoes Outlet",
+  "description": "Premium branded and genuine leather footwear outlet with direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
